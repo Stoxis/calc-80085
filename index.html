@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111214">
+  <title>Constant C-80085 — every answer is 80085</title>
+  <meta name="description" content="A calculator with one reliable answer: 80085. Add it, subtract it, multiply it, divide it — the answer is always 80085.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324262b'/%3E%3Crect x='8' y='8' width='48' height='20' rx='5' fill='%23c4d3b1'/%3E%3Ctext x='52' y='24' font-family='monospace' font-weight='700' font-size='13' text-anchor='end' fill='%231c2815'%3E80085%3C/text%3E%3Cg fill='%23373a41'%3E%3Crect x='8' y='34' width='12' height='9' rx='3'/%3E%3Crect x='26' y='34' width='12' height='9' rx='3'/%3E%3Crect x='44' y='34' width='12' height='9' rx='3'/%3E%3Crect x='8' y='48' width='12' height='9' rx='3'/%3E%3Crect x='26' y='48' width='12' height='9' rx='3'/%3E%3Crect x='44' y='48' width='12' height='9' rx='3' fill='%23ff8a3d'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="intro">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Constant C-80085</p>
+      <h1>Every calculation ends<br><span class="accent">the same way.</span></h1>
+      <p class="lede">Add it. Subtract it. Multiply it. Divide it. This calculator has exactly one answer, and it is <strong>80085</strong>.</p>
+    </header>
+
+    <div class="workspace">
+      <section class="calculator" aria-label="Calculator">
+        <div class="calc-head">
+          <span class="brand">CONSTANT</span>
+          <span class="solar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="model">C-80085</span>
+        </div>
+
+        <div class="screen" aria-live="polite" aria-atomic="true">
+          <div class="screen-top">
+            <span class="screen-mode" aria-hidden="true">AUTO</span>
+            <span class="expression" id="expression"></span>
+          </div>
+          <div class="digits">
+            <span class="digits-ghost" aria-hidden="true">88888</span>
+            <output class="result" id="result">0</output>
+          </div>
+        </div>
+
+        <div class="keypad" role="group" aria-label="Keypad">
+          <button class="key key-fn key-ac" type="button" data-action="clear" aria-label="Clear">AC</button>
+          <button class="key key-fn key-back" type="button" data-action="backspace" aria-label="Backspace">⌫</button>
+          <button class="key key-op key-div" type="button" data-action="operator" data-operator="/" aria-label="Divide">÷</button>
+          <button class="key key-op key-mul" type="button" data-action="operator" data-operator="*" aria-label="Multiply">×</button>
+
+          <button class="key key-7" type="button" data-action="digit" data-digit="7">7</button>
+          <button class="key key-8" type="button" data-action="digit" data-digit="8">8</button>
+          <button class="key key-9" type="button" data-action="digit" data-digit="9">9</button>
+          <button class="key key-op key-sub" type="button" data-action="operator" data-operator="-" aria-label="Subtract">−</button>
+
+          <button class="key key-4" type="button" data-action="digit" data-digit="4">4</button>
+          <button class="key key-5" type="button" data-action="digit" data-digit="5">5</button>
+          <button class="key key-6" type="button" data-action="digit" data-digit="6">6</button>
+          <button class="key key-op key-add" type="button" data-action="operator" data-operator="+" aria-label="Add">+</button>
+
+          <button class="key key-1" type="button" data-action="digit" data-digit="1">1</button>
+          <button class="key key-2" type="button" data-action="digit" data-digit="2">2</button>
+          <button class="key key-3" type="button" data-action="digit" data-digit="3">3</button>
+
+          <button class="key key-0" type="button" data-action="digit" data-digit="0">0</button>
+          <button class="key key-dot" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+          <button class="key key-eq" type="button" data-action="equals" aria-label="Equals">=</button>
+        </div>
+      </section>
+
+      <aside class="history" aria-label="Calculation history">
+        <header class="history-head">
+          <div>
+            <h2>History <span class="badge" id="history-count" hidden></span></h2>
+            <p>All 80085, as promised.</p>
+          </div>
+          <button class="clear-history" id="clear-history" type="button" hidden>Clear</button>
+        </header>
+        <p class="history-empty" id="history-empty">No calculations yet. Punch in something ridiculous.</p>
+        <ol class="history-list" id="history-list"></ol>
+        <p class="history-foot">Stored locally in this browser. Nothing leaves this page.</p>
+      </aside>
+    </div>
+
+    <p class="hint">Keyboard works too: digits, <kbd>+</kbd> <kbd>−</kbd> <kbd>*</kbd> <kbd>/</kbd>, <kbd>Enter</kbd> to get 80085, <kbd>Backspace</kbd>, <kbd>Esc</kbd> to clear.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
